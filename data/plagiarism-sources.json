@@ -1,0 +1,42 @@
+[
+  {
+    "domain": "wikipedia.org",
+    "title": "Wikipedia - The Free Encyclopedia",
+    "keywords": ["information", "encyclopedia", "knowledge", "facts", "history"]
+  },
+  {
+    "domain": "britannica.com",
+    "title": "Encyclopedia Britannica",
+    "keywords": ["encyclopedia", "reference", "education", "academic"]
+  },
+  {
+    "domain": "scholar.google.com",
+    "title": "Google Scholar",
+    "keywords": ["academic", "research", "papers", "studies", "science"]
+  },
+  {
+    "domain": "researchgate.net",
+    "title": "ResearchGate",
+    "keywords": ["research", "academic", "publications", "scientists"]
+  },
+  {
+    "domain": "nature.com",
+    "title": "Nature Journal",
+    "keywords": ["science", "research", "nature", "biology", "physics"]
+  },
+  {
+    "domain": "sciencedirect.com",
+    "title": "ScienceDirect",
+    "keywords": ["science", "research", "academic", "journals"]
+  },
+  {
+    "domain": "medium.com",
+    "title": "Medium",
+    "keywords": ["articles", "blog", "writing", "content"]
+  },
+  {
+    "domain": "arxiv.org",
+    "title": "arXiv",
+    "keywords": ["preprint", "research", "physics", "mathematics", "computer science"]
+  }
+]

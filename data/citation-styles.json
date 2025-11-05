@@ -1,0 +1,107 @@
+{
+  "APA": {
+    "name": "APA (American Psychological Association)",
+    "description": "Used in psychology, education, and social sciences",
+    "example": "Smith, J. (2023). Title of article. Journal Name, 12(3), 45-67.",
+    "rules": {
+      "author": "Last name, First initial.",
+      "year": "(Year)",
+      "title": "Title in sentence case.",
+      "source": "Journal/Publisher information"
+    }
+  },
+  "MLA": {
+    "name": "MLA (Modern Language Association)",
+    "description": "Used in humanities, especially literature and language",
+    "example": "Smith, John. \"Title of Article.\" Journal Name, vol. 12, no. 3, 2023, pp. 45-67.",
+    "rules": {
+      "author": "Last name, First name.",
+      "title": "\"Title in Title Case.\"",
+      "source": "Publication details",
+      "medium": "Print/Web"
+    }
+  },
+  "Chicago": {
+    "name": "Chicago Manual of Style",
+    "description": "Used in history and some humanities",
+    "example": "Smith, John. \"Title of Article.\" Journal Name 12, no. 3 (2023): 45-67.",
+    "rules": {
+      "author": "Last name, First name.",
+      "title": "\"Title in Title Case.\"",
+      "source": "Publication details with volume and issue"
+    }
+  },
+  "Harvard": {
+    "name": "Harvard Style",
+    "description": "Common in UK universities and business",
+    "example": "Smith, J. (2023) 'Title of article', Journal Name, 12(3), pp. 45-67.",
+    "rules": {
+      "author": "Last name, Initial(s)",
+      "year": "(Year)",
+      "title": "'Title in sentence case'",
+      "source": "Journal, volume(issue), pages"
+    }
+  },
+  "Vancouver": {
+    "name": "Vancouver Style",
+    "description": "Used in medicine and sciences",
+    "example": "Smith J. Title of article. Journal Name. 2023;12(3):45-67.",
+    "rules": {
+      "author": "Last name Initial(s)",
+      "title": "Title in sentence case",
+      "source": "Journal. Year;volume(issue):pages"
+    }
+  },
+  "IEEE": {
+    "name": "IEEE (Institute of Electrical and Electronics Engineers)",
+    "description": "Used in engineering and computer science",
+    "example": "[1] J. Smith, \"Title of article,\" Journal Name, vol. 12, no. 3, pp. 45-67, 2023.",
+    "rules": {
+      "number": "[1]",
+      "author": "Initial. Last name",
+      "title": "\"Title in sentence case\"",
+      "source": "Journal, vol. X, no. Y, pp. Z, Year"
+    }
+  },
+  "AMA": {
+    "name": "AMA (American Medical Association)",
+    "description": "Used in medical and health sciences",
+    "example": "Smith J. Title of article. Journal Name. 2023;12(3):45-67.",
+    "rules": {
+      "author": "Last name Initial(s)",
+      "title": "Title in sentence case",
+      "source": "Journal. Year;volume(issue):pages"
+    }
+  },
+  "ACS": {
+    "name": "ACS (American Chemical Society)",
+    "description": "Used in chemistry",
+    "example": "Smith, J. Title of Article. Journal Name 2023, 12 (3), 45-67.",
+    "rules": {
+      "author": "Last name, Initial(s)",
+      "title": "Title in Title Case",
+      "source": "Journal Year, volume (issue), pages"
+    }
+  },
+  "OSCOLA": {
+    "name": "OSCOLA (Oxford Standard for Citation of Legal Authorities)",
+    "description": "Used in legal writing",
+    "example": "John Smith, 'Title of Article' (2023) 12(3) Journal Name 45.",
+    "rules": {
+      "author": "First name Last name",
+      "title": "'Title in Title Case'",
+      "source": "(Year) volume(issue) Journal page"
+    }
+  },
+  "CSE": {
+    "name": "CSE (Council of Science Editors)",
+    "description": "Used in natural sciences",
+    "example": "Smith J. 2023. Title of article. Journal Name. 12(3):45-67.",
+    "rules": {
+      "author": "Last name Initial(s)",
+      "year": "Year.",
+      "title": "Title in sentence case",
+      "source": "Journal. volume(issue):pages"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "email": "demo@plagly.com",
+    "password": "demo123",
+    "name": "Demo User",
+    "plan": "free",
+    "wordLimit": 1000,
+    "checksRemaining": 5
+  },
+  {
+    "id": "2",
+    "email": "pro@plagly.com",
+    "password": "pro123",
+    "name": "Pro User",
+    "plan": "pro",
+    "wordLimit": 10000,
+    "checksRemaining": 100
+  }
+]
